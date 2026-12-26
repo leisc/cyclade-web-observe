@@ -52,6 +52,10 @@ cp -r cyclade-web-observe ~/.claude/skills/
 | [`reference/ubuntu-deployment.md`](reference/ubuntu-deployment.md) | 无显示器服务器上部署 + 拿登录态（含 macOS 屏幕共享的 VNC 认证坑） |
 | [`reference/extension-example.ts`](reference/extension-example.ts) | 参考实现：双模式取页 + MCP 接管 + 结果校验 |
 | [`reference/measured-baseline.md`](reference/measured-baseline.md) | 全部实测数字：耗时、内存、搜索对比、置信度 |
+| [`scripts/login-desktop.sh`](scripts/login-desktop.sh) | 服务器上起 Xvfb + Chrome + x11vnc，供人工登录 |
+| [`scripts/chrome-profile.sh`](scripts/chrome-profile.sh) | 本机起专用 Chrome（持久 profile + CDP 端口） |
+| [`scripts/tabs.mjs`](scripts/tabs.mjs) | 管理 attach 模式下的标签页：列出 / 清理 / 自检 |
+| [`scripts/attach-call.mjs`](scripts/attach-call.mjs) | 一次性 CLI，对已登录浏览器发单次 MCP 调用 |
 
 ---
 

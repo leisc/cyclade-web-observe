@@ -69,7 +69,7 @@ CYCLADE_HOME=/opt/cyclade/data npx @cyclade/mcp doctor
 apt-get install -y xvfb x11vnc
 ```
 
-启动（脚本见本仓库同级项目的 `login-desktop.sh`，核心就三行）：
+启动（完整脚本见 [`scripts/login-desktop.sh`](../scripts/login-desktop.sh)，核心就三行）：
 
 ```bash
 Xvfb :99 -screen 0 1440x900x24 -nolisten tcp -ac &
